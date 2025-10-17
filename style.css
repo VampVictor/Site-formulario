@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+:root {
+    font-size: 62.5%;
+}
+
+body {
+    font-size: 1.6rem;
+    background: oklch(21.73% 0.0844 28.068);
+    color: aliceblue;
+}
+
+#page {
+    max-width: 120rem;
+    margin-inline: auto;
+}
+
+header {
+    padding-block: 3rem;
+    text-align: center;
+}
+
+fieldset {
+    padding: 2rem;
+    border-radius: 1rem;
+    margin-bottom: 3rem;
+}
+
+fieldset div {
+    margin-bottom: 1rem;
+
+    label {
+        display: block;
+        margin-bottom: .5rem;
+    }
+
+    input {
+        padding: 1rem;
+        border-radius: 1rem;
+        border: none;
+        outline: none;
+        color: oklch(28.2% 0.091 267.935);
+    }
+
+    input:focus {
+        outline: 2px solid oklch(37.9% 0.146 265.522);
+    }
+
+    input::placeholder {
+        color: oklch(60.381% 0.13629 256.099);
+    }
+
+    input[type=checkbox],
+    input[type=radio] {
+        outline: none;
+    }
+
+    input[type=checkbox] + label
+    input[type=radio] + label {
+
+        display: inline;
+    }
+
+    select {
+        padding: 1rem;
+        border-radius: 1rem;
+        outline: none;
+        color: oklch(28.2% 0.091 267.935);
+    }
+
+}
+
+button {
+    padding: 1rem;
+    width: 10rem;
+    margin-bottom: 2rem;
+    border-radius: 1rem;
+    border: none;
+    background: oklch(78.9% 0.154 211.53);
+    color: aliceblue;
+    font-weight: 700;
+}
+
+button:hover{
+    cursor: pointer;
+    background: oklch(55.746% 0.09774 213.399);
+    transition: background .3s;
+}
+
+@media(max-width: 600px) {
+    body {
+        padding-inline: 1rem;
+    }
+}
